@@ -1,0 +1,20 @@
+name: scroll_forwarder
+description: Forwards unclaimed pointer scroll input to a target scroll position.
+version: 1.0.0
+repository: https://github.com/hanskokx/scroll_forwarder
+issue_tracker: https://github.com/hanskokx/scroll_forwarder/issues
+
+environment:
+  sdk: ^3.12.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  arcane_analysis: ^1.0.5
+  flutter_test:
+    sdk: flutter
+
+flutter: null
