@@ -1,6 +1,6 @@
 name: scroll_forwarder
 description: Forwards unclaimed pointer scroll input to a target scroll position.
-version: 1.0.0
+version: 1.0.0+1
 repository: https://github.com/hanskokx/scroll_forwarder
 issue_tracker: https://github.com/hanskokx/scroll_forwarder/issues
 
